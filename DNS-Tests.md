@@ -224,6 +224,11 @@ $dig +subnet=1.0.0.0 +short TXT o-o.myaddr.l.google.com @8.8.8.8
 #todo
 ```
 -->
+
+### Encrypted-SNI
+
+https://www.cloudflare.com/ssl/encrypted-sni/
+
 # Authoritative
 
 http://dnsviz.net/
