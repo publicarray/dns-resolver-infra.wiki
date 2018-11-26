@@ -50,7 +50,7 @@ http://sentinel.research.icann.org/ Source Code: https://github.com/paulehoffman
 https://www.dnsleaktest.com/
 
 ```sh
-# You can use drill, kdig, dig or any other cool *dig tool
+# You can use drill, kdig, dig or any other *dig tools
 dig whoami.akamai.net +short
 dig -t aaaa whoami.akamai.net +short
 dig -t txt o-o.myaddr.l.google.com +short
