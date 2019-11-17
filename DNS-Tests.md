@@ -67,6 +67,8 @@ dig -t txt amiblocked.dnswl.org +short
 
 # For macOS I always forget the command to query it's DNS stack so I'll this here
 dscacheutil -q host -a name example.com
+# Query current DNS servers on macOS
+networksetup -listallnetworkservices
 networksetup -getdnsservers Wi-Fi
 ```
 ## DNS Rebind test
