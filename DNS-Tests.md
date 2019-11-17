@@ -64,6 +64,10 @@ dig -t txt whoami-ecs.v4.powerdns.org +short
 dig -t txt whoami-ecs.v6.powerdns.org +short
 dig -t loc latlon.v4.powerdns.org +short
 dig -t txt amiblocked.dnswl.org +short
+
+# For macOS I always forget the command to query it's DNS stack so I'll this here
+dscacheutil -q host -a name example.com
+networksetup -getdnsservers Wi-Fi
 ```
 ## DNS Rebind test
 
